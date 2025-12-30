@@ -1,0 +1,27 @@
+iframe {
+    border: 10px double #000;
+    border-radius: 8px;
+}
+
+h1 {
+    border: 10px dashed green;
+    border-radius: 20px;
+    background: red;
+    font-style: italic;
+    text-decoration: underline;
+
+}
+
+img {
+    border: 20px dotted blue;
+}
+
+li {
+    background: #0c0101;
+    color: aqua;
+}
+
+h3 {
+    background: #0c0101;
+    color: aqua;
+}
